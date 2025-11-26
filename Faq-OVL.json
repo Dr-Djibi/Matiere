@@ -1,6 +1,28 @@
 {
-    "Bactériologie": "https://files.catbox.moe/wcwdji.txt",
-    "Virologie": "",
-    "Parasitologie": "",
-    "Cardiologie": ""
+  "Render-variable": {
+    "title": "Guide : Changer une variable sur Render",
+    "steps": [
+      {
+        "text": "1. Allez sur votre tableau de bord Render et sélectionnez votre service.",
+        "image": "" 
+      },
+      {
+        "text": "2. Dans l'onglet 'Environment', trouvez la variable à modifier (ex: PREFIXE) ou ajoutez-en une nouvelle.",
+        "image": ""
+      },
+      {
+        "text": "3. Sauvegardez les changements. Render redéploiera automatiquement votre bot.",
+        "image": "" 
+      }
+    ]
+  },
+  "Koyeb-variable": {
+    "title": "Guide : Modifier une variable sur Koyeb",
+    "steps": [
+      {
+        "text": "1. Rendez-vous sur le Dashboard Koyeb et votre application.",
+        "image": ""
+      }
+    ]
+  }
 }
